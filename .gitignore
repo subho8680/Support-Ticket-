@@ -1,0 +1,26 @@
+# Environment and secret files
+.env
+.env.*
+!.env.example
+# Java / Gradle build output
+**/.gradle/
+**/build/
+**/bin/
+*.class
+
+# Frontend dependencies and build output
+**/node_modules/
+**/dist/
+**/coverage/
+**/.vite/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Operating system and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
